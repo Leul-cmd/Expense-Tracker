@@ -23,3 +23,13 @@ g++ -std=c++17 -Wall -Wextra -o expense_cli main.cpp
 ./expense_cli add food 8.50 lunch wrap
 ./expense_cli summary
 ./expense_cli summary food
+
+## Example Usage
+> ./expense_cli add food 8.50 lunch wrap
+Added expense
+> ./expense_cli add transit 2.00 bus fare
+Added expense
+> ./expense_cli summary
+[food] $8.50 - lunch wrap
+[transit] $2.00 - bus fare
+Total: $10.50
